@@ -1,0 +1,6 @@
+{
+  "name": "Deguyguy Graphics",
+  "description": "Independent graphic design studio by Mohammed Abdul Hakim. Affordable, fast, and creative flyers, posters, branding, social media graphics, and invitation cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
