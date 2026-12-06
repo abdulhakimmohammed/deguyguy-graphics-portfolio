@@ -11,7 +11,7 @@
     <meta property="og:title" content="Deguyguy Graphics — Creative Designs. Powerful Impressions." />
     <meta
       property="og:description"
-      content="Bringing ideas to life through design. Explore original flyers, posters, invitation cards, and social media graphics by Deguyguy Graphics."
+      content="Bringing ideas to life through design. Explore original flyers, posters, logos, invitation cards, and social media graphics by Deguyguy Graphics."
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -22,9 +22,3374 @@
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <style>
+      :root {
+        --navy: #111827;
+        --navy-deep: #0b101b;
+        --navy-hover: #1f2937;
+        --purple: #6d28d9;
+        --purple-hover: #5b21b6;
+        --lavender: #a78bfa;
+        --white: #ffffff;
+        --grey: #f3f4f6;
+        --border-subtle: rgba(17, 24, 39, 0.1);
+        --border-medium: rgba(17, 24, 39, 0.16);
+        --text-muted: rgba(17, 24, 39, 0.72);
+        --text-soft: rgba(17, 24, 39, 0.58);
+        --font-display: 'Bricolage Grotesque', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+        --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        --radius-sm: 6px;
+        --radius-md: 8px;
+        --radius-lg: 12px;
+        --radius-xl: 16px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        font-family: var(--font-body);
+        color: var(--navy);
+        background-color: var(--white);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background-color: var(--white);
+        color: var(--navy);
+        line-height: 1.5;
+      }
+
+      ::selection {
+        background-color: var(--purple);
+        color: var(--white);
+      }
+
+      h1,
+      h2,
+      h3,
+      .font-display {
+        font-family: var(--font-display);
+        margin: 0;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      input,
+      select,
+      textarea {
+        font-family: inherit;
+      }
+
+      button:focus-visible,
+      a:focus-visible,
+      input:focus-visible,
+      select:focus-visible,
+      textarea:focus-visible {
+        outline: 2px solid var(--purple);
+        outline-offset: 2px;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1152px;
+        margin-left: auto;
+        margin-right: auto;
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+
+      @media (min-width: 640px) {
+        .container {
+          padding-left: 24px;
+          padding-right: 24px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .container {
+          padding-left: 32px;
+          padding-right: 32px;
+        }
+      }
+
+      /* Brand Logo */
+      .brand-logo-h {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        white-space: nowrap;
+        flex-shrink: 0;
+        user-select: none;
+      }
+
+      .brand-logo-h .brand-bar {
+        width: 3px;
+        height: 20px;
+        border-radius: 999px;
+        background-color: var(--purple);
+      }
+
+      .brand-logo-h .brand-words {
+        display: inline-flex;
+        align-items: baseline;
+        gap: 6px;
+      }
+
+      .brand-logo-h .brand-main {
+        font-family: var(--font-display);
+        font-size: 1.15rem;
+        font-weight: 700;
+        letter-spacing: -0.025em;
+        color: var(--navy);
+      }
+
+      .brand-logo-h .brand-sub {
+        font-size: 10px;
+        font-weight: 600;
+        letter-spacing: 0.22em;
+        color: var(--purple);
+      }
+
+      .brand-logo-stacked {
+        display: inline-flex;
+        flex-direction: column;
+        align-items: flex-start;
+        line-height: 1;
+        user-select: none;
+      }
+
+      .brand-logo-stacked .brand-top {
+        display: inline-flex;
+        align-items: baseline;
+        gap: 6px;
+      }
+
+      .brand-logo-stacked .brand-main {
+        font-family: var(--font-display);
+        font-size: 1.5rem;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        color: var(--white);
+      }
+
+      .brand-logo-stacked.is-light .brand-main {
+        color: var(--navy);
+      }
+
+      .brand-logo-stacked .brand-square {
+        width: 8px;
+        height: 8px;
+        border-radius: 2px;
+        background-color: var(--lavender);
+      }
+
+      .brand-logo-stacked.is-light .brand-square {
+        background-color: var(--purple);
+      }
+
+      .brand-logo-stacked .brand-bottom {
+        margin-top: 6px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .brand-logo-stacked .brand-rule {
+        width: 20px;
+        height: 1.5px;
+        background-color: var(--lavender);
+      }
+
+      .brand-logo-stacked.is-light .brand-rule {
+        background-color: var(--purple);
+      }
+
+      .brand-logo-stacked .brand-sub {
+        font-size: 10px;
+        font-weight: 600;
+        letter-spacing: 0.28em;
+        color: var(--lavender);
+      }
+
+      .brand-logo-stacked.is-light .brand-sub {
+        color: var(--purple);
+      }
+
+      /* Header / Top Bar */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        border-bottom: 1px solid var(--border-subtle);
+        background-color: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 32px;
+        padding-top: 14px;
+        padding-bottom: 14px;
+      }
+
+      .brand-btn {
+        background: none;
+        border: none;
+        padding: 0;
+        cursor: pointer;
+        border-radius: var(--radius-sm);
+      }
+
+      .desktop-nav {
+        display: none;
+        align-items: center;
+        gap: 28px;
+      }
+
+      @media (min-width: 768px) {
+        .desktop-nav {
+          display: flex;
+        }
+      }
+
+      .nav-link {
+        position: relative;
+        background: none;
+        border: none;
+        padding: 4px 0;
+        font-size: 14px;
+        font-weight: 500;
+        color: rgba(17, 24, 39, 0.75);
+        cursor: pointer;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: color 0.15s ease;
+      }
+
+      .nav-link:hover {
+        color: var(--navy);
+      }
+
+      .nav-link.is-active {
+        color: var(--purple);
+        font-weight: 600;
+      }
+
+      .nav-link.is-active::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -2px;
+        height: 2px;
+        border-radius: 999px;
+        background-color: var(--purple);
+      }
+
+      .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-shrink: 0;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        border-radius: var(--radius-md);
+        font-weight: 600;
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        border: 1px solid transparent;
+        transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+      }
+
+      .btn-sm {
+        padding: 8px 16px;
+        font-size: 12px;
+      }
+
+      .btn-md {
+        padding: 10px 20px;
+        font-size: 14px;
+      }
+
+      .btn-lg {
+        padding: 12px 24px;
+        font-size: 14px;
+      }
+
+      .btn-primary {
+        background-color: var(--purple);
+        color: var(--white);
+      }
+
+      .btn-primary:hover {
+        background-color: var(--purple-hover);
+      }
+
+      .btn-navy {
+        background-color: var(--navy);
+        color: var(--white);
+      }
+
+      .btn-navy:hover {
+        background-color: var(--navy-hover);
+      }
+
+      .btn-outline {
+        background-color: var(--white);
+        color: var(--navy);
+        border-color: rgba(17, 24, 39, 0.2);
+      }
+
+      .btn-outline:hover {
+        background-color: var(--grey);
+        border-color: var(--navy);
+      }
+
+      .btn-outline-dark {
+        background-color: transparent;
+        color: var(--white);
+        border-color: rgba(255, 255, 255, 0.22);
+      }
+
+      .btn-outline-dark:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+
+      .header-cta-desktop {
+        display: none;
+      }
+
+      @media (min-width: 640px) {
+        .header-cta-desktop {
+          display: inline-flex;
+        }
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border-radius: var(--radius-md);
+        border: 1px solid rgba(17, 24, 39, 0.12);
+        background-color: var(--white);
+        color: var(--navy);
+        cursor: pointer;
+      }
+
+      .mobile-menu-btn:hover {
+        background-color: var(--grey);
+      }
+
+      @media (min-width: 768px) {
+        .mobile-menu-btn {
+          display: none;
+        }
+      }
+
+      .mobile-drawer {
+        border-top: 1px solid var(--border-subtle);
+        background-color: var(--white);
+        padding: 16px;
+      }
+
+      .mobile-drawer[hidden] {
+        display: none;
+      }
+
+      .mobile-nav-list {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .mobile-nav-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        text-align: left;
+        background: none;
+        border: none;
+        border-radius: var(--radius-md);
+        padding: 10px 12px;
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--navy);
+        cursor: pointer;
+      }
+
+      .mobile-nav-item:hover {
+        background-color: var(--grey);
+      }
+
+      .mobile-nav-item.is-active {
+        background-color: rgba(109, 40, 217, 0.08);
+        color: var(--purple);
+        font-weight: 600;
+      }
+
+      .mobile-nav-cta {
+        margin-top: 8px;
+        width: 100%;
+      }
+
+      /* Main Layout */
+      main {
+        flex: 1;
+      }
+
+      .section-kicker {
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        color: var(--purple);
+      }
+
+      .section-kicker-light {
+        color: var(--lavender);
+      }
+
+      /* Hero Section */
+      .hero-section {
+        border-bottom: 1px solid var(--border-subtle);
+        background-color: var(--white);
+        padding: 56px 0;
+      }
+
+      @media (min-width: 640px) {
+        .hero-section {
+          padding: 80px 0;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .hero-section {
+          padding: 92px 0;
+        }
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 48px;
+        align-items: center;
+      }
+
+      @media (min-width: 1024px) {
+        .hero-grid {
+          grid-template-columns: repeat(12, minmax(0, 1fr));
+        }
+
+        .hero-copy-col {
+          grid-column: span 6 / span 6;
+        }
+
+        .hero-media-col {
+          grid-column: span 6 / span 6;
+        }
+      }
+
+      .hero-title {
+        margin-top: 16px;
+        font-size: clamp(2.25rem, 4.2vw, 3.5rem);
+        font-weight: 700;
+        line-height: 1.08;
+        letter-spacing: -0.025em;
+        color: var(--navy);
+        text-wrap: balance;
+      }
+
+      .hero-tagline {
+        margin-top: 12px;
+        font-family: var(--font-display);
+        font-size: 1.125rem;
+        font-weight: 600;
+        color: var(--purple);
+      }
+
+      .hero-desc {
+        margin-top: 16px;
+        max-width: 560px;
+        font-size: 1rem;
+        line-height: 1.65;
+        color: var(--text-muted);
+      }
+
+      @media (min-width: 640px) {
+        .hero-desc {
+          font-size: 1.125rem;
+        }
+      }
+
+      .hero-cta-row {
+        margin-top: 32px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .hero-audience {
+        margin-top: 28px;
+        font-size: 12px;
+        line-height: 1.6;
+        color: var(--text-soft);
+      }
+
+      .hero-showcase-frame {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        border-radius: var(--radius-xl);
+        border: 1px solid var(--border-subtle);
+        background-color: var(--grey);
+        padding: 16px;
+      }
+
+      @media (min-width: 640px) {
+        .hero-showcase-frame {
+          padding: 20px;
+        }
+      }
+
+      .hero-showcase-stack {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .hero-tile {
+        display: block;
+        width: 100%;
+        padding: 8px;
+        border-radius: var(--radius-lg);
+        border: 1px solid var(--border-subtle);
+        background-color: var(--white);
+        cursor: pointer;
+        transition: transform 0.2s ease, border-color 0.2s ease;
+      }
+
+      .hero-tile:hover {
+        transform: translateY(-2px);
+        border-color: rgba(109, 40, 217, 0.35);
+      }
+
+      .hero-tile img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: var(--radius-md);
+      }
+
+      /* Band Sections */
+      .band-grey {
+        background-color: var(--grey);
+        padding: 64px 0;
+      }
+
+      .band-white {
+        background-color: var(--white);
+        padding: 64px 0;
+      }
+
+      .band-navy {
+        background-color: var(--navy);
+        color: var(--white);
+        padding: 64px 0;
+      }
+
+      @media (min-width: 640px) {
+        .band-grey,
+        .band-white,
+        .band-navy {
+          padding: 80px 0;
+        }
+      }
+
+      .section-header-row {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 16px;
+        border-bottom: 1px solid var(--border-subtle);
+        padding-bottom: 24px;
+      }
+
+      @media (min-width: 640px) {
+        .section-header-row {
+          flex-direction: row;
+          align-items: flex-end;
+        }
+      }
+
+      .section-heading {
+        margin-top: 6px;
+        font-size: 1.625rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--navy);
+        text-wrap: balance;
+      }
+
+      @media (min-width: 640px) {
+        .section-heading {
+          font-size: 2rem;
+        }
+      }
+
+      .section-subcopy {
+        margin-top: 8px;
+        max-width: 640px;
+        font-size: 14px;
+        line-height: 1.65;
+        color: var(--text-muted);
+      }
+
+      .text-link-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: none;
+        border: none;
+        padding: 0;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--purple);
+        white-space: nowrap;
+        cursor: pointer;
+        transition: color 0.15s ease;
+      }
+
+      .text-link-btn:hover {
+        color: var(--purple-hover);
+      }
+
+      .text-link-btn-light {
+        color: var(--lavender);
+      }
+
+      .text-link-btn-light:hover {
+        color: var(--white);
+      }
+
+      /* Masonry Portfolio Grid (Preserves 100% natural aspect ratios) */
+      .masonry-grid {
+        margin-top: 36px;
+        column-count: 1;
+        column-gap: 24px;
+      }
+
+      @media (min-width: 640px) {
+        .masonry-grid {
+          column-count: 2;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .masonry-grid {
+          column-count: 3;
+        }
+      }
+
+      .project-card {
+        break-inside: avoid;
+        margin-bottom: 24px;
+        border-radius: var(--radius-lg);
+        border: 1px solid var(--border-subtle);
+        background-color: var(--white);
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        overflow: hidden;
+      }
+
+      .project-card:hover {
+        border-color: rgba(109, 40, 217, 0.38);
+        box-shadow: 0 12px 28px rgba(17, 24, 39, 0.06);
+      }
+
+      .project-media-btn {
+        position: relative;
+        display: block;
+        width: 100%;
+        padding: 12px;
+        border: none;
+        background-color: var(--grey);
+        cursor: pointer;
+        text-align: left;
+      }
+
+      .project-media-inner {
+        position: relative;
+        overflow: hidden;
+        border-radius: var(--radius-md);
+        background-color: rgba(17, 24, 39, 0.05);
+      }
+
+      .project-media-inner img {
+        display: block;
+        width: 100%;
+        height: auto;
+        transition: transform 0.25s ease;
+      }
+
+      .project-card:hover .project-media-inner img {
+        transform: scale(1.015);
+      }
+
+      .project-hover-overlay {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: flex-end;
+        justify-content: flex-end;
+        padding: 12px;
+        background: linear-gradient(to top, rgba(17, 24, 39, 0.48), transparent 55%);
+        opacity: 0;
+        transition: opacity 0.2s ease;
+        pointer-events: none;
+      }
+
+      .project-card:hover .project-hover-overlay,
+      .project-media-btn:focus-visible .project-hover-overlay {
+        opacity: 1;
+      }
+
+      .project-hover-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        border-radius: var(--radius-sm);
+        background-color: rgba(17, 24, 39, 0.92);
+        padding: 6px 10px;
+        font-size: 12px;
+        font-weight: 500;
+        color: var(--white);
+      }
+
+      .project-fallback {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        aspect-ratio: 4 / 3;
+        padding: 24px;
+        text-align: center;
+        color: var(--text-soft);
+      }
+
+      .project-body {
+        padding: 18px 20px;
+      }
+
+      .project-category {
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--purple);
+      }
+
+      .project-title {
+        margin-top: 4px;
+        font-size: 1rem;
+        font-weight: 600;
+        line-height: 1.35;
+        color: var(--navy);
+      }
+
+      .project-title-btn {
+        background: none;
+        border: none;
+        padding: 0;
+        font: inherit;
+        color: inherit;
+        text-align: left;
+        cursor: pointer;
+      }
+
+      .project-title-btn:hover {
+        color: var(--purple);
+      }
+
+      .project-desc {
+        margin-top: 8px;
+        font-size: 14px;
+        line-height: 1.6;
+        color: var(--text-muted);
+      }
+
+      .project-footer {
+        margin-top: 16px;
+        padding-top: 12px;
+        border-top: 1px solid rgba(17, 24, 39, 0.08);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .project-action-muted {
+        background: none;
+        border: none;
+        padding: 0;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--text-muted);
+        cursor: pointer;
+      }
+
+      .project-action-muted:hover {
+        color: var(--navy);
+      }
+
+      .project-action-accent {
+        background: none;
+        border: none;
+        padding: 0;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--purple);
+        cursor: pointer;
+      }
+
+      .project-action-accent:hover {
+        color: var(--purple-hover);
+      }
+
+      /* Navy About / Why Choose Us Grid */
+      .two-col-split {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+
+      @media (min-width: 1024px) {
+        .two-col-split {
+          grid-template-columns: repeat(12, minmax(0, 1fr));
+        }
+
+        .col-span-5 {
+          grid-column: span 5 / span 5;
+        }
+
+        .col-span-7 {
+          grid-column: span 7 / span 7;
+        }
+      }
+
+      .why-grid {
+        margin-top: 16px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      @media (min-width: 640px) {
+        .why-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      .why-card {
+        border-radius: var(--radius-lg);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background-color: rgba(255, 255, 255, 0.03);
+        padding: 20px;
+      }
+
+      .why-card-head {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .why-card-title {
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--white);
+      }
+
+      .why-card-copy {
+        margin-top: 10px;
+        font-size: 14px;
+        line-height: 1.6;
+        color: rgba(255, 255, 255, 0.72);
+      }
+
+      /* Services Overview Grid */
+      .services-grid {
+        margin-top: 36px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      @media (min-width: 768px) {
+        .services-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .services-grid {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+      }
+
+      .service-card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border-radius: var(--radius-lg);
+        border: 1px solid var(--border-subtle);
+        background-color: var(--white);
+        padding: 24px;
+        transition: border-color 0.15s ease;
+      }
+
+      .service-card:hover {
+        border-color: rgba(109, 40, 217, 0.35);
+      }
+
+      .service-num {
+        font-size: 12px;
+        font-weight: 600;
+        font-variant-numeric: tabular-nums;
+        color: var(--purple);
+      }
+
+      .service-card-title {
+        margin-top: 8px;
+        font-size: 1.125rem;
+        font-weight: 600;
+        color: var(--navy);
+      }
+
+      .service-card-copy {
+        margin-top: 8px;
+        font-size: 14px;
+        line-height: 1.6;
+        color: var(--text-muted);
+      }
+
+      .service-card-foot {
+        margin-top: 20px;
+        padding-top: 16px;
+        border-top: 1px solid rgba(17, 24, 39, 0.08);
+      }
+
+      /* CTA Banner */
+      .cta-banner {
+        border-radius: var(--radius-xl);
+        background-color: var(--navy);
+        color: var(--white);
+        padding: 32px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 28px;
+      }
+
+      @media (min-width: 640px) {
+        .cta-banner {
+          padding: 48px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .cta-banner {
+          flex-direction: row;
+          align-items: center;
+        }
+      }
+
+      /* Page Headers */
+      .page-hero {
+        border-bottom: 1px solid var(--border-subtle);
+        background-color: var(--white);
+        padding: 48px 0;
+      }
+
+      .page-hero.is-grey {
+        background-color: var(--grey);
+      }
+
+      @media (min-width: 640px) {
+        .page-hero {
+          padding: 68px 0;
+        }
+      }
+
+      .page-h1 {
+        margin-top: 8px;
+        max-width: 760px;
+        font-size: clamp(1.875rem, 3.6vw, 3rem);
+        font-weight: 700;
+        line-height: 1.14;
+        letter-spacing: -0.02em;
+        color: var(--navy);
+        text-wrap: balance;
+      }
+
+      .page-lead {
+        margin-top: 14px;
+        max-width: 680px;
+        font-size: 1rem;
+        line-height: 1.65;
+        color: var(--text-muted);
+      }
+
+      @media (min-width: 640px) {
+        .page-lead {
+          font-size: 1.125rem;
+        }
+      }
+
+      /* Portfolio Filter Bar */
+      .filter-bar {
+        margin-top: 28px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .filter-tab {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border-radius: var(--radius-md);
+        padding: 8px 16px;
+        font-size: 13px;
+        font-weight: 600;
+        white-space: nowrap;
+        cursor: pointer;
+        border: 1px solid var(--border-subtle);
+        background-color: var(--grey);
+        color: rgba(17, 24, 39, 0.8);
+        transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+      }
+
+      .filter-tab:hover {
+        border-color: rgba(109, 40, 217, 0.4);
+        color: var(--navy);
+      }
+
+      .filter-tab.is-active {
+        background-color: var(--purple);
+        border-color: var(--purple);
+        color: var(--white);
+      }
+
+      .filter-count {
+        font-size: 12px;
+        font-variant-numeric: tabular-nums;
+        color: var(--text-soft);
+      }
+
+      .filter-tab.is-active .filter-count {
+        color: var(--lavender);
+      }
+
+      .gallery-meta-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        font-size: 12px;
+        font-weight: 500;
+        color: var(--text-soft);
+      }
+
+      .empty-state-box {
+        max-width: 640px;
+        margin: 0 auto;
+        border-radius: var(--radius-xl);
+        border: 1px solid var(--border-subtle);
+        background-color: var(--white);
+        padding: 40px 28px;
+        text-align: center;
+      }
+
+      /* About Page */
+      .owner-card {
+        border-radius: var(--radius-xl);
+        background-color: var(--navy);
+        color: var(--white);
+        padding: 32px;
+      }
+
+      .owner-card-divider {
+        margin-top: 24px;
+        padding-top: 24px;
+        border-top: 1px solid rgba(255, 255, 255, 0.14);
+      }
+
+      .mv-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      @media (min-width: 768px) {
+        .mv-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      .mv-card {
+        border-radius: var(--radius-xl);
+        border: 1px solid var(--border-subtle);
+        background-color: var(--white);
+        padding: 32px;
+      }
+
+      /* Services List Page */
+      .services-list {
+        border-top: 1px solid var(--border-subtle);
+        border-bottom: 1px solid var(--border-subtle);
+      }
+
+      .service-row {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 32px 0;
+        border-bottom: 1px solid var(--border-subtle);
+      }
+
+      .service-row:last-child {
+        border-bottom: none;
+      }
+
+      @media (min-width: 1024px) {
+        .service-row {
+          grid-template-columns: repeat(12, minmax(0, 1fr));
+          align-items: start;
+          padding: 40px 0;
+        }
+
+        .sr-col-title {
+          grid-column: span 5 / span 5;
+        }
+
+        .sr-col-desc {
+          grid-column: span 4 / span 4;
+        }
+
+        .sr-col-cta {
+          grid-column: span 3 / span 3;
+          display: flex;
+          flex-direction: column;
+          align-items: flex-end;
+          gap: 10px;
+        }
+      }
+
+      .deliverables-list {
+        list-style: none;
+        margin: 16px 0 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .deliverables-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+        font-size: 13px;
+        font-weight: 500;
+        color: rgba(17, 24, 39, 0.78);
+      }
+
+      /* Contact Page */
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      @media (min-width: 1024px) {
+        .contact-grid {
+          grid-template-columns: repeat(12, minmax(0, 1fr));
+        }
+
+        .contact-info-col {
+          grid-column: span 5 / span 5;
+        }
+
+        .contact-form-col {
+          grid-column: span 7 / span 7;
+        }
+      }
+
+      .contact-panel-dark {
+        border-radius: var(--radius-xl);
+        background-color: var(--navy);
+        color: var(--white);
+        padding: 28px;
+      }
+
+      @media (min-width: 640px) {
+        .contact-panel-dark {
+          padding: 32px;
+        }
+      }
+
+      .contact-channel-box {
+        border-radius: var(--radius-lg);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background-color: rgba(255, 255, 255, 0.04);
+        padding: 16px;
+      }
+
+      .form-card {
+        border-radius: var(--radius-xl);
+        border: 1px solid var(--border-subtle);
+        background-color: var(--white);
+        padding: 28px;
+      }
+
+      @media (min-width: 640px) {
+        .form-card {
+          padding: 36px;
+        }
+      }
+
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      .form-label {
+        display: block;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--navy);
+      }
+
+      .form-control {
+        margin-top: 6px;
+        width: 100%;
+        border-radius: var(--radius-md);
+        border: 1px solid rgba(17, 24, 39, 0.18);
+        background-color: var(--white);
+        padding: 10px 14px;
+        font-size: 14px;
+        color: var(--navy);
+      }
+
+      .form-control.is-invalid {
+        border-color: #dc2626;
+        background-color: rgba(254, 242, 242, 0.5);
+      }
+
+      .form-error {
+        margin-top: 6px;
+        font-size: 12px;
+        font-weight: 500;
+        color: #dc2626;
+      }
+
+      .brief-ready-box {
+        margin-top: 24px;
+        border-radius: var(--radius-lg);
+        border: 1px solid rgba(109, 40, 217, 0.3);
+        background-color: rgba(109, 40, 217, 0.04);
+        padding: 20px;
+      }
+
+      /* Footer */
+      .site-footer {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        background-color: var(--navy);
+        color: var(--white);
+        padding: 56px 0 36px;
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      @media (min-width: 768px) {
+        .footer-grid {
+          grid-template-columns: repeat(12, minmax(0, 1fr));
+        }
+
+        .footer-brand-col {
+          grid-column: span 5 / span 5;
+        }
+
+        .footer-nav-col {
+          grid-column: span 3 / span 3;
+        }
+
+        .footer-contact-col {
+          grid-column: span 4 / span 4;
+        }
+      }
+
+      .footer-link-list {
+        list-style: none;
+        margin: 16px 0 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .footer-link-btn {
+        background: none;
+        border: none;
+        padding: 0;
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.72);
+        cursor: pointer;
+        text-align: left;
+      }
+
+      .footer-link-btn:hover {
+        color: var(--lavender);
+      }
+
+      .footer-bottom {
+        margin-top: 48px;
+        padding-top: 24px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.56);
+      }
+
+      @media (min-width: 640px) {
+        .footer-bottom {
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+        }
+      }
+
+      /* Floating WhatsApp Button */
+      .floating-wa {
+        position: fixed;
+        right: 16px;
+        bottom: 16px;
+        z-index: 30;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border-radius: 999px;
+        background-color: var(--purple);
+        color: var(--white);
+        padding: 10px 16px;
+        font-size: 12px;
+        font-weight: 600;
+        box-shadow: 0 10px 25px rgba(17, 24, 39, 0.25);
+        white-space: nowrap;
+        transition: transform 0.15s ease, background-color 0.15s ease;
+      }
+
+      .floating-wa:hover {
+        transform: translateY(-2px);
+        background-color: var(--purple-hover);
+      }
+
+      @media (min-width: 640px) {
+        .floating-wa {
+          right: 24px;
+          bottom: 24px;
+          font-size: 14px;
+        }
+      }
+
+      /* Lightbox Modal */
+      .lightbox-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba(17, 24, 39, 0.94);
+        backdrop-filter: blur(6px);
+        padding: 16px;
+      }
+
+      .lightbox-backdrop[hidden] {
+        display: none;
+      }
+
+      .lightbox-dialog {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        max-height: 92vh;
+        width: 100%;
+        max-width: 1024px;
+        overflow: hidden;
+        border-radius: var(--radius-lg);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        background-color: var(--navy);
+        box-shadow: 0 24px 50px rgba(0, 0, 0, 0.45);
+      }
+
+      @media (min-width: 1024px) {
+        .lightbox-dialog {
+          flex-direction: row;
+        }
+      }
+
+      .lightbox-stage {
+        position: relative;
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: var(--navy-deep);
+        padding: 16px;
+      }
+
+      @media (min-width: 640px) {
+        .lightbox-stage {
+          padding: 24px;
+        }
+      }
+
+      .lightbox-stage img {
+        max-height: 58vh;
+        width: auto;
+        max-width: 100%;
+        object-fit: contain;
+        border-radius: var(--radius-sm);
+      }
+
+      @media (min-width: 1024px) {
+        .lightbox-stage img {
+          max-height: 82vh;
+        }
+      }
+
+      .lightbox-arrow {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 40px;
+        height: 40px;
+        border-radius: 999px;
+        border: none;
+        background-color: rgba(17, 24, 39, 0.85);
+        color: var(--white);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: background-color 0.15s ease;
+      }
+
+      .lightbox-arrow:hover {
+        background-color: var(--purple);
+      }
+
+      .lightbox-arrow.prev {
+        left: 12px;
+      }
+
+      .lightbox-arrow.next {
+        right: 12px;
+      }
+
+      .lightbox-sidebar {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        background-color: var(--navy);
+        padding: 20px;
+        color: var(--white);
+      }
+
+      @media (min-width: 640px) {
+        .lightbox-sidebar {
+          padding: 24px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .lightbox-sidebar {
+          width: 320px;
+          flex-shrink: 0;
+          border-top: none;
+          border-left: 1px solid rgba(255, 255, 255, 0.1);
+        }
+      }
+
+      .lightbox-close {
+        width: 36px;
+        height: 36px;
+        border-radius: var(--radius-md);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        background: none;
+        color: rgba(255, 255, 255, 0.85);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+      }
+
+      .lightbox-close:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+        color: var(--white);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        * {
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
   </head>
-  <body class="bg-white text-[#111827] antialiased selection:bg-[#6D28D9] selection:text-white">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body>
+    <!-- TOP BAR -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <!-- Zone 1: Brand Wordmark (replaceable in SITE_CONFIG.logo) -->
+        <button
+          type="button"
+          class="brand-btn"
+          data-nav="home"
+          aria-label="Deguyguy Graphics Home"
+          id="header-brand-slot"
+        ></button>
+
+        <!-- Zone 2: Single-line Navigation Links -->
+        <nav class="desktop-nav" aria-label="Primary Navigation" id="desktop-nav"></nav>
+
+        <!-- Zone 3: Single Primary Action + Mobile Menu Trigger -->
+        <div class="header-actions">
+          <button type="button" class="btn btn-sm btn-primary header-cta-desktop" id="header-cta-btn">
+            Get a Design
+          </button>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-toggle"
+            aria-expanded="false"
+            aria-label="Open navigation menu"
+          ></button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <nav class="mobile-nav-list" aria-label="Mobile Navigation" id="mobile-nav"></nav>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="app-main"></main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="site-footer"></footer>
+
+    <!-- FLOATING WHATSAPP CONVERSION BUTTON -->
+    <a
+      href="https://wa.me/233592046641?text=Hello%20Deguyguy%20Graphics%2C%20I%20would%20like%20to%20enquire%20about%20a%20graphic%20design%20project."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="floating-wa"
+      aria-label="Chat with Deguyguy Graphics on WhatsApp"
+    >
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+      </svg>
+      <span>Chat on WhatsApp</span>
+    </a>
+
+    <!-- FULLSCREEN LIGHTBOX MODAL -->
+    <div
+      class="lightbox-backdrop"
+      id="lightbox-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-title"
+      hidden
+    >
+      <div class="lightbox-dialog" id="lightbox-dialog">
+        <div class="lightbox-stage">
+          <img id="lightbox-img" src="" alt="" referrerpolicy="no-referrer" />
+          <button
+            type="button"
+            class="lightbox-arrow prev"
+            id="lightbox-prev"
+            aria-label="Previous project"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m15 18-6-6 6-6" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="lightbox-arrow next"
+            id="lightbox-next"
+            aria-label="Next project"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+        </div>
+        <div class="lightbox-sidebar">
+          <div>
+            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;">
+              <span id="lightbox-category" style="font-size:12px;font-weight:600;color:#A78BFA;"></span>
+              <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 6 6 18" />
+                  <path d="m6 6 12 12" />
+                </svg>
+              </button>
+            </div>
+            <h2 id="lightbox-title" style="margin-top:12px;font-size:1.25rem;font-weight:700;line-height:1.35;color:#FFFFFF;"></h2>
+            <p id="lightbox-desc" style="margin-top:12px;font-size:14px;line-height:1.65;color:rgba(255,255,255,0.75);"></p>
+          </div>
+          <div style="margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.1);display:flex;flex-direction:column;gap:10px;">
+            <button type="button" class="btn btn-md btn-primary" style="width:100%;" id="lightbox-request-btn">
+              Request a Similar Design
+            </button>
+            <a
+              id="lightbox-whatsapp-btn"
+              href="https://wa.me/233592046641"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-md btn-outline-dark"
+              style="width:100%;"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+              </svg>
+              <span>Enquire on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        'use strict';
+
+        // =====================================================================
+        // 1. EDITABLE STUDIO CONFIGURATION & CONTENT
+        // Update your studio details, logo image paths, social links, services,
+        // or portfolio projects right here without changing the layout code.
+        // =====================================================================
+
+        const SITE_CONFIG = {
+          businessName: 'Deguyguy Graphics',
+          ownerName: 'Mohammed Abdul Hakim',
+          businessType: 'Independent Graphic Design Studio',
+          slogan: 'Affordable • Fast • Creative',
+          headline: 'Creative Designs. Powerful Impressions.',
+          tagline: 'Bringing Ideas to Life Through Design.',
+          heroDescription:
+            'From eye-catching flyers to memorable brand identities, we transform ideas into creative designs that make your message stand out.',
+          audienceSummary:
+            'Serving individuals, businesses, churches, organizations, entrepreneurs, and event organizers.',
+          logo: {
+            mainText: 'DEGUYGUY',
+            subText: 'GRAPHICS',
+            // To swap in a custom graphic logo later, provide file paths below (e.g. './assets/logo-light.svg')
+            customLogoLightSrc: null,
+            customLogoDarkSrc: null,
+          },
+          contact: {
+            whatsappDisplay: '+233592046641',
+            whatsappNumber: '233592046641',
+            whatsappUrl: 'https://wa.me/233592046641',
+            email: 'abdulhakimmohammed059@gmail.com',
+            emailUrl: 'mailto:abdulhakimmohammed059@gmail.com',
+          },
+          socials: [
+            { name: 'Instagram', url: null, statusNote: 'Not yet linked' },
+            { name: 'TikTok', url: null, statusNote: 'Not yet linked' },
+          ],
+          navigation: [
+            { id: 'home', label: 'Home' },
+            { id: 'portfolio', label: 'Portfolio' },
+            { id: 'about', label: 'About' },
+            { id: 'services', label: 'Services' },
+            { id: 'contact', label: 'Contact' },
+          ],
+        };
+
+        const PORTFOLIO_CATEGORIES = [
+          { id: 'all', label: 'All Projects', shortLabel: 'All' },
+          { id: 'flyers-posters', label: 'Flyers & Posters', shortLabel: 'Flyers & Posters' },
+          {
+            id: 'logos-branding',
+            label: 'Logos & Branding',
+            shortLabel: 'Logos & Branding',
+            emptyHint:
+              'Standalone brand identity and logo showcases are being prepared for this gallery. Contact the studio to view custom branding samples or request a logo design.',
+          },
+          {
+            id: 'business-cards',
+            label: 'Business Cards',
+            shortLabel: 'Business Cards',
+            emptyHint:
+              'Business card layouts are available upon direct enquiry while new print samples are prepared for upload. Request a custom card layout tailored to your brand.',
+          },
+          { id: 'social-media', label: 'Social Media Designs', shortLabel: 'Social Media' },
+          { id: 'invitation-cards', label: 'Invitation Cards', shortLabel: 'Invitation Cards' },
+          { id: 'other', label: 'Other Projects', shortLabel: 'Other Projects' },
+        ];
+
+        const PORTFOLIO_PROJECTS = [
+          {
+            id: 'living-house-menswear',
+            title: 'The Living House — Menswear & Tailoring Poster',
+            primaryCategory: 'flyers-posters',
+            categories: ['flyers-posters'],
+            categoryLabel: 'Flyers & Posters',
+            imageSrc: './assets/aistudio/Untitled_design__2__8389c60c.png',
+            description:
+              'Commercial fashion poster combining a structured service checklist, product photography, gold typography, and a scannable QR code on a dark luxury backdrop.',
+            featuredOnHome: true,
+            requestedServiceName: 'Flyer and Poster Design',
+          },
+          {
+            id: 'stravio-brand-identity',
+            title: 'Stravio — Brand Identity & Client Acquisition Card',
+            primaryCategory: 'logos-branding',
+            categories: ['logos-branding', 'business-cards'],
+            categoryLabel: 'Logos & Branding',
+            imageSrc: './assets/aistudio/Untitled_design__3__e87f2140.png',
+            description:
+              'Executive navy-and-gold brand identity layout presenting the custom Stravio wordmark, positioning statement, and four core system pillars.',
+            featuredOnHome: true,
+            requestedServiceName: 'Logo Design and Branding',
+          },
+          {
+            id: 'anti-supporters-union-logo',
+            title: 'Anti Supporters Union — Club Crest Logo',
+            primaryCategory: 'logos-branding',
+            categories: ['logos-branding'],
+            categoryLabel: 'Logos & Branding',
+            imageSrc: './assets/aistudio/Black_Brown_Modern_Concept_Football_Club_Logo_13e3970e.png',
+            description:
+              'Circular club emblem featuring a crowned owl crest, symmetrical fleur-de-lis details, and rich brown-and-gold typography.',
+            requestedServiceName: 'Logo Design and Branding',
+          },
+          {
+            id: 'kelcy-luxury-logo',
+            title: 'KELCY — Luxury Brand Logo',
+            primaryCategory: 'logos-branding',
+            categories: ['logos-branding'],
+            categoryLabel: 'Logos & Branding',
+            imageSrc: './assets/aistudio/Black_Gold_Elegant_Luxury_Jewelry_Logo_c66e6b05.png',
+            description:
+              'Minimalist gold-on-black brand mark combining a soaring bird motif, circular arc framing, and geometric display lettering.',
+            requestedServiceName: 'Logo Design and Branding',
+          },
+          {
+            id: 'jummah-mubarak-greeting',
+            title: 'Jummah Mubarak — Minimalist Greeting Post',
+            primaryCategory: 'social-media',
+            categories: ['social-media', 'other'],
+            categoryLabel: 'Social Media Designs',
+            imageSrc: './assets/aistudio/Eid_Mubarak_Minimalist_Look_3f26aa08.png',
+            description:
+              'Minimalist turquoise social media greeting card pairing clean white typography with a black-and-gold lantern and book stand visual.',
+            requestedServiceName: 'Social Media Graphics',
+          },
+          {
+            id: 'mr-mrs-narrow-naming',
+            title: 'Mr & Mrs Narrow — Baby Naming Ceremony Invitation',
+            primaryCategory: 'invitation-cards',
+            categories: ['invitation-cards', 'social-media'],
+            categoryLabel: 'Invitation Cards',
+            imageSrc: './assets/aistudio/MR_And_MRS_NARROW_bedf6ab2.png',
+            description:
+              'Soft lavender frosted-glass invitation card featuring circular date typography, venue details, and gentle newborn photography.',
+            featuredOnHome: true,
+            requestedServiceName: 'Invitation Card Design',
+          },
+          {
+            id: 'kstu-cssa-welcome-december',
+            title: 'Welcome December — KsTU CSSA',
+            primaryCategory: 'social-media',
+            categories: ['social-media', 'flyers-posters'],
+            categoryLabel: 'Social Media Designs',
+            imageSrc: './assets/aistudio/december_9c1c50a5.png',
+            description:
+              'New-month social media poster pairing a deep navy backdrop, bold 3D orange ribbon typography, and clean portrait composition.',
+            featuredOnHome: true,
+            requestedServiceName: 'Social Media Graphics',
+          },
+          {
+            id: 'quophi-bhaddhest-football-hub',
+            title: 'Quophi Bhaddhest Football Hub — Product Promo',
+            primaryCategory: 'social-media',
+            categories: ['social-media', 'flyers-posters'],
+            categoryLabel: 'Social Media Designs',
+            imageSrc: './assets/aistudio/Do_it_Quophi_Bhaddhest_0242763920_Football_Hub_d407440d.png',
+            description:
+              'Square sports retail graphic highlighting featured football boots, multi-product thumbnails, Kumasi location, and nationwide delivery details.',
+            featuredOnHome: true,
+            requestedServiceName: 'Social Media Graphics',
+          },
+          {
+            id: 'afobiko-bohye-ba-gold',
+            title: 'Afobiko Yaw Dominic — Campaign Poster (Gold Edition)',
+            primaryCategory: 'flyers-posters',
+            categories: ['flyers-posters', 'social-media'],
+            categoryLabel: 'Flyers & Posters',
+            imageSrc: './assets/aistudio/A.K.A_Bohye_Ba_98cd68c2.png',
+            description:
+              'Dark-emerald and metallic-gold political campaign poster blending subtle pattern textures with bold candidate typography.',
+            featuredOnHome: true,
+            requestedServiceName: 'Flyer and Poster Design',
+          },
+          {
+            id: 'afobiko-bohye-ba-light',
+            title: 'Afobiko Yaw Dominic — Campaign Poster (Light Edition)',
+            primaryCategory: 'flyers-posters',
+            categories: ['flyers-posters', 'social-media'],
+            categoryLabel: 'Flyers & Posters',
+            imageSrc: './assets/aistudio/afobiko_yaw_dominic_a.k.a_bohye_ba_bddfbb33.png',
+            description:
+              'Clean white-backdrop campaign poster crafted for an Atebubu-Amantin Constituency Deputy Youth Organizer bid with party emblem and motto.',
+            requestedServiceName: 'Flyer and Poster Design',
+          },
+          {
+            id: 'biggest-tee-tiedye',
+            title: 'Biggest Tee — Tie & Dye Apparel Flyer',
+            primaryCategory: 'flyers-posters',
+            categories: ['flyers-posters', 'social-media'],
+            categoryLabel: 'Flyers & Posters',
+            imageSrc: './assets/aistudio/Chrissy_s_f6123855.png',
+            description:
+              'Vibrant apparel showcase flyer built around an editorial garment collage, clear product list, location badge, and direct phone contact bar.',
+            requestedServiceName: 'Flyer and Poster Design',
+          },
+          {
+            id: 'apple-mall-yusah-prestige',
+            title: 'Apple Mall by Yusah Prestige — Gadget Promo',
+            primaryCategory: 'social-media',
+            categories: ['social-media', 'flyers-posters'],
+            categoryLabel: 'Social Media Designs',
+            imageSrc: './assets/aistudio/YUSAH_PRESTIGE__1__7ef27f0f.jpg',
+            description:
+              'Digital promotional graphic for a consumer electronics retailer highlighting device categories, trade-in services, store address, and hotlines.',
+            requestedServiceName: 'Social Media Graphics',
+          },
+          {
+            id: 'sarasteve-5th-graduation',
+            title: 'Sarasteve Training Institute — 5th Graduation Ceremony',
+            primaryCategory: 'invitation-cards',
+            categories: ['invitation-cards', 'other'],
+            categoryLabel: 'Invitation Cards',
+            imageSrc: './assets/aistudio/Sarasteve_e3f44709.jpg',
+            description:
+              'Formal navy-and-gold invitation banner designed for an institute graduation ceremony with clear date, venue, and RSVP typography.',
+            requestedServiceName: 'Invitation Card Design',
+          },
+          {
+            id: 'kstu-cssa-welcome-back',
+            title: 'Welcome Back to School — KsTU CSSA',
+            primaryCategory: 'social-media',
+            categories: ['social-media', 'flyers-posters'],
+            categoryLabel: 'Social Media Designs',
+            imageSrc: './assets/aistudio/Mohammed_Abdul_Hakim_9d6d43de.png',
+            description:
+              'Student association welcome-back graphic pairing layered outline display typography, campus crests, and clean portrait composition.',
+            requestedServiceName: 'Social Media Graphics',
+          },
+          {
+            id: 'abubakar-rukayya-wedding-fatiha',
+            title: 'Abubakar & Rukayya — Wedding Fatiha Invitation',
+            primaryCategory: 'invitation-cards',
+            categories: ['invitation-cards'],
+            categoryLabel: 'Invitation Cards',
+            imageSrc: './assets/aistudio/WhatsApp_Image_2026-11-23_at_11.27.32_1d91e786.jpeg',
+            description:
+              'Ceremonial Wedding Fatiha invitation card framed with crimson geometric accents, gold rule lines, and structured schedule details.',
+            requestedServiceName: 'Invitation Card Design',
+          },
+          {
+            id: 'thomas-divini-portrait',
+            title: 'Thomas Divini Cold Store — Portrait Poster',
+            primaryCategory: 'flyers-posters',
+            categories: ['flyers-posters'],
+            categoryLabel: 'Flyers & Posters',
+            imageSrc: './assets/aistudio/Thomas_Divini_Cold_Store_Poster_890b5af7.png',
+            description:
+              'High-visibility retail poster showcasing frozen meat, poultry, and seafood selections alongside bold storefront contact details.',
+            requestedServiceName: 'Flyer and Poster Design',
+          },
+          {
+            id: 'thomas-divini-landscape',
+            title: 'Thomas Divini Cold Store — Wide Banner',
+            primaryCategory: 'flyers-posters',
+            categories: ['flyers-posters'],
+            categoryLabel: 'Flyers & Posters',
+            imageSrc: './assets/aistudio/thomas_divini_5fb8f162.jpg',
+            description:
+              'Horizontal commercial banner layout adapted for signage and digital headers with balanced product grid framing.',
+            requestedServiceName: 'Event Promotional Materials',
+          },
+          {
+            id: 'mohammed-hawa-wedding',
+            title: 'Mohammed & Hawa — Marriage Ceremony Invitation',
+            primaryCategory: 'invitation-cards',
+            categories: ['invitation-cards', 'social-media'],
+            categoryLabel: 'Invitation Cards',
+            imageSrc:
+              './assets/aistudio/Copy_of_Pink_and_Green_Traditional_Floral_Wedding_Invitation_Instagram_Post_04f8a85b.png',
+            description:
+              'Warm floral wedding invitation and social post combining botanical borders, gold ring accents, portrait cutout, and ceremony logistics.',
+            requestedServiceName: 'Invitation Card Design',
+          },
+          {
+            id: 'asiedu-keteke-memorial-portrait',
+            title: 'Asiedu Keteke — One-Week Observance Poster',
+            primaryCategory: 'other',
+            categories: ['other', 'flyers-posters'],
+            categoryLabel: 'Other Projects',
+            imageSrc: './assets/aistudio/Designer__1__9efe2077.png',
+            description:
+              'Dignified charcoal-and-gold commemorative poster crafted with classical serif titling, floral framing, and clear observance details.',
+            requestedServiceName: 'Event Promotional Materials',
+          },
+          {
+            id: 'asiedu-keteke-arrangement-card',
+            title: 'Asiedu Keteke — Funeral Arrangement Announcement',
+            primaryCategory: 'other',
+            categories: ['other', 'invitation-cards'],
+            categoryLabel: 'Other Projects',
+            imageSrc: './assets/aistudio/funeral_arangement_are_as_folows_aa33c8f0.png',
+            description:
+              'Landscape memorial announcement layout presenting the full three-day funeral schedule, venue, and family invitation cleanly.',
+            requestedServiceName: 'Event Promotional Materials',
+          },
+        ];
+
+        const STUDIO_SERVICES = [
+          {
+            id: 'flyer-poster',
+            number: '01',
+            title: 'Flyer and Poster Design',
+            summary:
+              'Clear, high-impact flyers and posters built to communicate offers, announcements, and events at a single glance—ready for both print and digital sharing.',
+            idealFor: 'Businesses, retail stores, churches, schools, and community announcements',
+            deliverables: [
+              'Print-ready high-resolution files',
+              'Digital sharing formats',
+              'Custom layout & visual hierarchy',
+            ],
+          },
+          {
+            id: 'logo-branding',
+            number: '02',
+            title: 'Logo Design and Branding',
+            summary:
+              'Distinctive brand marks and cohesive visual identities designed to give startups, entrepreneurs, and organizations an unmistakable presence.',
+            idealFor: 'New ventures, growing businesses, ministries, and personal brands',
+            deliverables: [
+              'Primary & secondary logo variations',
+              'Color palette & typography pairing',
+              'Versatile light/dark usage files',
+            ],
+          },
+          {
+            id: 'business-card',
+            number: '03',
+            title: 'Business Card Design',
+            summary:
+              'Clean, memorable business cards structured for instant readability and confident first impressions when meeting clients in person.',
+            idealFor: 'Entrepreneurs, professionals, retail owners, and corporate teams',
+            deliverables: [
+              'Front & back print-ready layout',
+              'Bleed & trim setup for print shops',
+              'Optional QR code integration',
+            ],
+          },
+          {
+            id: 'social-media',
+            number: '04',
+            title: 'Social Media Graphics',
+            summary:
+              'Scroll-stopping promotional posts, product spotlights, and campaign announcements tailored to the proportions of WhatsApp, Instagram, and Facebook.',
+            idealFor: 'Online vendors, gadget shops, fashion brands, and student associations',
+            deliverables: [
+              'Platform-sized square or portrait artwork',
+              'Product & promo layouts',
+              'Consistent brand styling',
+            ],
+          },
+          {
+            id: 'invitation-card',
+            number: '05',
+            title: 'Invitation Card Design',
+            summary:
+              'Thoughtfully composed invitation cards for weddings, graduations, naming ceremonies, and formal gatherings—crafted to honor meaningful occasions.',
+            idealFor: 'Weddings, graduations, family ceremonies, and formal receptions',
+            deliverables: [
+              'Print and digital invite versions',
+              'Clear schedule & RSVP formatting',
+              'Custom decorative or editorial framing',
+            ],
+          },
+          {
+            id: 'event-promotional',
+            number: '06',
+            title: 'Event Promotional Materials',
+            summary:
+              'Coordinated banners, observance posters, program announcements, and countdown graphics that keep audiences informed before and during your event.',
+            idealFor: 'Conferences, church programs, graduations, and memorial observances',
+            deliverables: [
+              'Main event poster & banner formats',
+              'Schedule & venue announcement cards',
+              'Digital and print-ready exports',
+            ],
+          },
+          {
+            id: 'general-design',
+            number: '07',
+            title: 'General Graphic Design Services',
+            summary:
+              'Flexible creative support for custom banners, storefront signage, labels, certificates, and specialized visual requests tailored to your exact brief.',
+            idealFor: 'Custom personal, organizational, and commercial design needs',
+            deliverables: [
+              'Custom-dimension artwork',
+              'Revisions to match your message',
+              'Direct collaboration from concept to final export',
+            ],
+          },
+        ];
+
+        const ABOUT_CONTENT = {
+          heading: 'Creativity with Purpose. Design with Impact.',
+          intro:
+            'Deguyguy Graphics is an independent creative design studio founded and owned by Mohammed Abdul Hakim. Built on a genuine passion for visual communication, the studio helps individuals, growing businesses, churches, organizations, entrepreneurs, and event organizers present their ideas with clarity and confidence.',
+          story:
+            'Great graphic design does more than decorate a page—it earns attention, organizes important details, and leaves a lasting impression. Whether it is a retail promotional flyer, a formal wedding or graduation invitation, a social media campaign, or a dignified commemorative poster, every piece is crafted to serve the message and the people behind it.',
+          philosophyTitle: 'Creative Philosophy',
+          philosophy:
+            'Every client brings a distinct voice and objective. Our approach starts by listening closely to what needs to be communicated, then shaping typography, imagery, color, and layout into artwork that feels balanced, legible, and memorable across print and screen.',
+          missionTitle: 'Our Mission',
+          mission:
+            'To deliver thoughtful, visually compelling graphic design that empowers individuals, businesses, and organizations to communicate effectively—without sacrificing affordability or turnaround speed.',
+          visionTitle: 'Our Vision',
+          vision:
+            'To grow as a trusted creative partner recognized for original design craft, dependable communication, and practical visual solutions that help clients stand out.',
+          values: [
+            {
+              title: 'Creativity',
+              description:
+                'Approaching every brief with fresh visual thinking so your flyers, invitations, and brand materials never blend into the background.',
+            },
+            {
+              title: 'Affordability',
+              description:
+                'Providing accessible, fair quotation options tailored to independent entrepreneurs, community groups, churches, and growing brands.',
+            },
+            {
+              title: 'Professionalism',
+              description:
+                'Maintaining clear communication, careful attention to typography and detail, and clean final files ready for print or digital release.',
+            },
+            {
+              title: 'Originality',
+              description:
+                'Tailoring every composition to your specific audience, occasion, and identity rather than forcing one-size-fits-all templates.',
+            },
+            {
+              title: 'Reliability',
+              description:
+                'Respecting your deadlines with fast, responsive collaboration so your designs are ready when your event or launch needs them.',
+            },
+          ],
+          whyChooseUs: [
+            {
+              title: 'Affordable',
+              detail: 'Flexible, transparent quotations tailored to the scope of your project without hidden surprises.',
+            },
+            {
+              title: 'Fast Turnaround',
+              detail: 'Responsive communication and dependable delivery timelines so you stay on schedule.',
+            },
+            {
+              title: 'Creative Craft',
+              detail: 'Purpose-built layouts with clear hierarchy, readable details, and strong visual appeal.',
+            },
+            {
+              title: 'Direct Collaboration',
+              detail: 'Work directly with the designer via WhatsApp or email from initial idea to final artwork.',
+            },
+          ],
+        };
+
+        // =====================================================================
+        // 2. APPLICATION STATE & HELPERS
+        // =====================================================================
+
+        const VALID_PAGES = ['home', 'portfolio', 'about', 'services', 'contact'];
+        const PAGE_TITLES = {
+          home: `${SITE_CONFIG.businessName} — ${SITE_CONFIG.headline}`,
+          portfolio: `Portfolio — ${SITE_CONFIG.businessName}`,
+          about: `About — ${SITE_CONFIG.businessName}`,
+          services: `Services — ${SITE_CONFIG.businessName}`,
+          contact: `Contact — ${SITE_CONFIG.businessName}`,
+        };
+
+        const state = {
+          activePage: getPageFromHash(),
+          mobileMenuOpen: false,
+          activeCategory: 'all',
+          lightboxProjectId: null,
+          preselectedService: STUDIO_SERVICES[0].title,
+          referenceProjectTitle: '',
+          submittedBrief: null,
+        };
+
+        function getPageFromHash() {
+          const hash = window.location.hash.replace('#', '').toLowerCase();
+          return VALID_PAGES.includes(hash) ? hash : 'home';
+        }
+
+        function escapeHtml(value) {
+          return String(value)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+        }
+
+        function buildWhatsAppUrl(message) {
+          return `https://wa.me/${SITE_CONFIG.contact.whatsappNumber}?text=${encodeURIComponent(message)}`;
+        }
+
+        function buildMailtoUrl(subject, body) {
+          return `mailto:${SITE_CONFIG.contact.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        }
+
+        // Inline SVG Icon Set
+        const ICONS = {
+          menu: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>',
+          close: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>',
+          arrowRight: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>',
+          arrowRightSm: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>',
+          expand: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 3 6 6"/><path d="M21 3v6h-6"/><path d="m9 21-6-6"/><path d="M3 21v-6h6"/></svg>',
+          whatsapp: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>',
+          mail: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>',
+          checkCircle: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>',
+          check: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6D28D9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>',
+          external: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>',
+          copy: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6D28D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>',
+          image: '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#6D28D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>',
+        };
+
+        // =====================================================================
+        // 3. REUSABLE RENDERERS
+        // =====================================================================
+
+        function renderBrandLogo(variant, layout) {
+          const customSrc =
+            variant === 'dark' ? SITE_CONFIG.logo.customLogoDarkSrc : SITE_CONFIG.logo.customLogoLightSrc;
+
+          if (customSrc) {
+            return `<img src="${escapeHtml(customSrc)}" alt="${escapeHtml(SITE_CONFIG.businessName)}" referrerpolicy="no-referrer" style="height:36px;width:auto;object-fit:contain;" />`;
+          }
+
+          if (layout === 'stacked') {
+            return `
+              <span class="brand-logo-stacked ${variant === 'light' ? 'is-light' : ''}">
+                <span class="brand-top">
+                  <span class="brand-main">${escapeHtml(SITE_CONFIG.logo.mainText)}</span>
+                  <span class="brand-square" aria-hidden="true"></span>
+                </span>
+                <span class="brand-bottom">
+                  <span class="brand-rule" aria-hidden="true"></span>
+                  <span class="brand-sub">${escapeHtml(SITE_CONFIG.logo.subText)}</span>
+                </span>
+              </span>
+            `;
+          }
+
+          return `
+            <span class="brand-logo-h">
+              <span class="brand-bar" aria-hidden="true"></span>
+              <span class="brand-words">
+                <span class="brand-main">${escapeHtml(SITE_CONFIG.logo.mainText)}</span>
+                <span class="brand-sub">${escapeHtml(SITE_CONFIG.logo.subText)}</span>
+              </span>
+            </span>
+          `;
+        }
+
+        function renderProjectCard(project) {
+          return `
+            <article class="project-card">
+              <button
+                type="button"
+                class="project-media-btn"
+                data-open-lightbox="${escapeHtml(project.id)}"
+                aria-label="View full preview of ${escapeHtml(project.title)}"
+              >
+                <div class="project-media-inner">
+                  <img
+                    src="${escapeHtml(project.imageSrc)}"
+                    alt="${escapeHtml(project.title)}"
+                    decoding="async"
+                    referrerpolicy="no-referrer"
+                    data-smart-img="card"
+                  />
+                  <div class="project-hover-overlay">
+                    <span class="project-hover-tag">
+                      ${ICONS.expand}
+                      <span>View Artwork</span>
+                    </span>
+                  </div>
+                </div>
+              </button>
+
+              <div class="project-body">
+                <div class="project-category">${escapeHtml(project.categoryLabel)}</div>
+                <h3 class="project-title">
+                  <button
+                    type="button"
+                    class="project-title-btn"
+                    data-open-lightbox="${escapeHtml(project.id)}"
+                  >
+                    ${escapeHtml(project.title)}
+                  </button>
+                </h3>
+                ${
+                  project.description
+                    ? `<p class="project-desc">${escapeHtml(project.description)}</p>`
+                    : ''
+                }
+                <div class="project-footer">
+                  <button
+                    type="button"
+                    class="project-action-muted"
+                    data-open-lightbox="${escapeHtml(project.id)}"
+                  >
+                    Inspect Full Size
+                  </button>
+                  <button
+                    type="button"
+                    class="project-action-accent"
+                    data-request-service="${escapeHtml(project.requestedServiceName)}"
+                    data-ref-title="${escapeHtml(project.title)}"
+                  >
+                    Request Similar Design →
+                  </button>
+                </div>
+              </div>
+            </article>
+          `;
+        }
+
+        function renderHeader() {
+          document.getElementById('header-brand-slot').innerHTML = renderBrandLogo('light', 'horizontal');
+
+          const desktopNav = document.getElementById('desktop-nav');
+          desktopNav.innerHTML = SITE_CONFIG.navigation
+            .map(
+              (item) => `
+              <button
+                type="button"
+                class="nav-link ${state.activePage === item.id ? 'is-active' : ''}"
+                data-nav="${escapeHtml(item.id)}"
+              >
+                ${escapeHtml(item.label)}
+              </button>
+            `
+            )
+            .join('');
+
+          const mobileNav = document.getElementById('mobile-nav');
+          mobileNav.innerHTML =
+            SITE_CONFIG.navigation
+              .map(
+                (item) => `
+              <button
+                type="button"
+                class="mobile-nav-item ${state.activePage === item.id ? 'is-active' : ''}"
+                data-nav="${escapeHtml(item.id)}"
+              >
+                <span>${escapeHtml(item.label)}</span>
+                ${state.activePage === item.id ? '<span style="font-size:12px;color:#6D28D9;">Active</span>' : ''}
+              </button>
+            `
+              )
+              .join('') +
+            `<button type="button" class="btn btn-md btn-primary mobile-nav-cta" id="mobile-cta-btn">Get a Design</button>`;
+
+          const mobileBtn = document.getElementById('mobile-menu-toggle');
+          mobileBtn.innerHTML = state.mobileMenuOpen ? ICONS.close : ICONS.menu;
+          mobileBtn.setAttribute('aria-expanded', String(state.mobileMenuOpen));
+          mobileBtn.setAttribute(
+            'aria-label',
+            state.mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'
+          );
+
+          const drawer = document.getElementById('mobile-drawer');
+          drawer.hidden = !state.mobileMenuOpen;
+        }
+
+        function renderFooter() {
+          const year = new Date().getFullYear();
+          const footer = document.getElementById('site-footer');
+
+          const socialsHtml = SITE_CONFIG.socials
+            .map((s) =>
+              s.url
+                ? `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" style="font-weight:500;color:#FFFFFF;">${escapeHtml(s.name)}</a>`
+                : `<span style="color:rgba(255,255,255,0.52);">${escapeHtml(s.name)}: ${escapeHtml(s.statusNote)}</span>`
+            )
+            .join('');
+
+          footer.innerHTML = `
+            <div class="container">
+              <div class="footer-grid">
+                <div class="footer-brand-col">
+                  ${renderBrandLogo('dark', 'stacked')}
+                  <p style="margin-top:16px;max-width:380px;font-size:14px;line-height:1.65;color:rgba(255,255,255,0.75);">
+                    ${escapeHtml(SITE_CONFIG.tagline)} Independent graphic design studio owned by ${escapeHtml(SITE_CONFIG.ownerName)}, delivering flyers, posters, brand identities, invitations, and social media graphics.
+                  </p>
+                  <p style="margin-top:16px;font-size:12px;font-weight:600;letter-spacing:0.06em;color:#A78BFA;">
+                    ${escapeHtml(SITE_CONFIG.slogan)}
+                  </p>
+                </div>
+
+                <div class="footer-nav-col">
+                  <h3 style="font-size:14px;font-weight:600;color:#FFFFFF;">Studio</h3>
+                  <ul class="footer-link-list">
+                    ${SITE_CONFIG.navigation
+                      .map(
+                        (item) => `
+                        <li>
+                          <button type="button" class="footer-link-btn" data-nav="${escapeHtml(item.id)}">
+                            ${escapeHtml(item.label)}
+                          </button>
+                        </li>
+                      `
+                      )
+                      .join('')}
+                  </ul>
+                </div>
+
+                <div class="footer-contact-col">
+                  <h3 style="font-size:14px;font-weight:600;color:#FFFFFF;">Direct Contact</h3>
+                  <div style="margin-top:16px;display:flex;flex-direction:column;gap:12px;font-size:14px;">
+                    <a href="${escapeHtml(SITE_CONFIG.contact.whatsappUrl)}" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.82);">
+                      <span style="color:#A78BFA;display:inline-flex;">${ICONS.whatsapp}</span>
+                      <span>WhatsApp: ${escapeHtml(SITE_CONFIG.contact.whatsappDisplay)}</span>
+                    </a>
+                    <a href="${escapeHtml(SITE_CONFIG.contact.emailUrl)}" style="display:flex;align-items:center;gap:10px;word-break:break-all;color:rgba(255,255,255,0.82);">
+                      <span style="color:#A78BFA;display:inline-flex;">${ICONS.mail}</span>
+                      <span>${escapeHtml(SITE_CONFIG.contact.email)}</span>
+                    </a>
+                  </div>
+
+                  <div style="margin-top:24px;padding-top:16px;border-top:1px solid rgba(255,255,255,0.1);">
+                    <p style="font-size:12px;font-weight:500;color:rgba(255,255,255,0.6);">Social Channels</p>
+                    <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:16px;font-size:12px;">
+                      ${socialsHtml}
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="footer-bottom">
+                <p>© ${year} ${escapeHtml(SITE_CONFIG.businessName)}. All rights reserved.</p>
+                <p>Studio Owner: ${escapeHtml(SITE_CONFIG.ownerName)}</p>
+              </div>
+            </div>
+          `;
+        }
+
+        // =====================================================================
+        // 4. PAGE VIEWS
+        // =====================================================================
+
+        function renderHomePage() {
+          const heroShowcase = [
+            PORTFOLIO_PROJECTS[0], // The Living House
+            PORTFOLIO_PROJECTS[1], // Stravio Brand Identity
+            PORTFOLIO_PROJECTS[5], // Mr & Mrs Narrow Naming Ceremony
+          ];
+
+          const featuredProjects = PORTFOLIO_PROJECTS.filter((p) => p.featuredOnHome).slice(0, 6);
+
+          return `
+            <section class="hero-section">
+              <div class="container hero-grid">
+                <div class="hero-copy-col">
+                  <p class="section-kicker">${escapeHtml(SITE_CONFIG.businessName)} · ${escapeHtml(SITE_CONFIG.slogan)}</p>
+                  <h1 class="hero-title">${escapeHtml(SITE_CONFIG.headline)}</h1>
+                  <p class="hero-tagline">${escapeHtml(SITE_CONFIG.tagline)}</p>
+                  <p class="hero-desc">${escapeHtml(SITE_CONFIG.heroDescription)}</p>
+
+                  <div class="hero-cta-row">
+                    <button type="button" class="btn btn-lg btn-primary" data-nav="portfolio">
+                      <span>View Our Work</span>
+                      ${ICONS.arrowRight}
+                    </button>
+                    <button type="button" class="btn btn-lg btn-outline" data-nav="contact">
+                      <span>Get a Design</span>
+                    </button>
+                  </div>
+
+                  <p class="hero-audience">${escapeHtml(SITE_CONFIG.audienceSummary)}</p>
+                </div>
+
+                <div class="hero-media-col">
+                  <div class="hero-showcase-frame">
+                    <button type="button" class="hero-tile" data-open-lightbox="${escapeHtml(heroShowcase[0].id)}" aria-label="View ${escapeHtml(heroShowcase[0].title)}">
+                      <img src="${escapeHtml(heroShowcase[0].imageSrc)}" alt="${escapeHtml(heroShowcase[0].title)}" decoding="async" referrerpolicy="no-referrer" data-smart-img="hero" />
+                    </button>
+                    <div class="hero-showcase-stack">
+                      <button type="button" class="hero-tile" data-open-lightbox="${escapeHtml(heroShowcase[1].id)}" aria-label="View ${escapeHtml(heroShowcase[1].title)}">
+                        <img src="${escapeHtml(heroShowcase[1].imageSrc)}" alt="${escapeHtml(heroShowcase[1].title)}" decoding="async" referrerpolicy="no-referrer" data-smart-img="hero" />
+                      </button>
+                      <button type="button" class="hero-tile" data-open-lightbox="${escapeHtml(heroShowcase[2].id)}" aria-label="View ${escapeHtml(heroShowcase[2].title)}">
+                        <img src="${escapeHtml(heroShowcase[2].imageSrc)}" alt="${escapeHtml(heroShowcase[2].title)}" decoding="async" referrerpolicy="no-referrer" data-smart-img="hero" />
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="band-grey">
+              <div class="container">
+                <div class="section-header-row">
+                  <div>
+                    <p class="section-kicker">Selected Portfolio</p>
+                    <h2 class="section-heading">Recent Design Work</h2>
+                    <p class="section-subcopy">
+                      Authentic posters, flyers, brand identities, invitations, and promotional graphics produced for real businesses, institutions, and ceremonies. Click any piece to inspect full size.
+                    </p>
+                  </div>
+                  <button type="button" class="text-link-btn" data-nav="portfolio">
+                    <span>View All ${PORTFOLIO_PROJECTS.length} Projects</span>
+                    ${ICONS.arrowRight}
+                  </button>
+                </div>
+
+                <div class="masonry-grid">
+                  ${featuredProjects.map(renderProjectCard).join('')}
+                </div>
+
+                <div style="margin-top:36px;text-align:center;">
+                  <button type="button" class="btn btn-lg btn-navy" data-nav="portfolio">
+                    <span>Explore Full Portfolio Gallery</span>
+                    <span style="color:#A78BFA;display:inline-flex;">${ICONS.arrowRight}</span>
+                  </button>
+                </div>
+              </div>
+            </section>
+
+            <section class="band-navy">
+              <div class="container two-col-split">
+                <div class="col-span-5">
+                  <p class="section-kicker section-kicker-light">About the Studio</p>
+                  <h2 class="section-heading" style="color:#FFFFFF;margin-top:8px;">
+                    Independent Design Craft by ${escapeHtml(SITE_CONFIG.ownerName)}
+                  </h2>
+                  <p style="margin-top:16px;font-size:15px;line-height:1.7;color:rgba(255,255,255,0.75);">
+                    ${escapeHtml(ABOUT_CONTENT.intro)}
+                  </p>
+                  <button type="button" class="text-link-btn text-link-btn-light" style="margin-top:24px;" data-nav="about">
+                    <span>Read Our Story &amp; Values</span>
+                    ${ICONS.arrowRight}
+                  </button>
+                </div>
+
+                <div class="col-span-7">
+                  <p class="section-kicker section-kicker-light">Why Choose Us</p>
+                  <div class="why-grid">
+                    ${ABOUT_CONTENT.whyChooseUs
+                      .map(
+                        (item, idx) => `
+                        <div class="why-card">
+                          <div class="why-card-head">
+                            ${ICONS.checkCircle}
+                            <h3 class="why-card-title">0${idx + 1}. ${escapeHtml(item.title)}</h3>
+                          </div>
+                          <p class="why-card-copy">${escapeHtml(item.detail)}</p>
+                        </div>
+                      `
+                      )
+                      .join('')}
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="band-white">
+              <div class="container">
+                <div class="section-header-row">
+                  <div>
+                    <p class="section-kicker">What We Design</p>
+                    <h2 class="section-heading">Studio Services</h2>
+                    <p class="section-subcopy">
+                      Tailored graphic design services built around clear communication, strong visual hierarchy, and reliable delivery.
+                    </p>
+                  </div>
+                  <button type="button" class="text-link-btn" data-nav="services">
+                    <span>All 7 Services</span>
+                    ${ICONS.arrowRight}
+                  </button>
+                </div>
+
+                <div class="services-grid">
+                  ${STUDIO_SERVICES.slice(0, 6)
+                    .map(
+                      (s) => `
+                      <div class="service-card">
+                        <div>
+                          <span class="service-num">${escapeHtml(s.number)}</span>
+                          <h3 class="service-card-title">${escapeHtml(s.title)}</h3>
+                          <p class="service-card-copy">${escapeHtml(s.summary)}</p>
+                        </div>
+                        <div class="service-card-foot">
+                          <button type="button" class="project-action-accent" data-request-service="${escapeHtml(s.title)}" style="display:inline-flex;align-items:center;gap:6px;">
+                            <span>Request Quotation</span>
+                            ${ICONS.arrowRightSm}
+                          </button>
+                        </div>
+                      </div>
+                    `
+                    )
+                    .join('')}
+                </div>
+              </div>
+            </section>
+
+            <section class="band-grey" style="border-top:1px solid var(--border-subtle);">
+              <div class="container">
+                <div class="cta-banner">
+                  <div style="max-width:560px;">
+                    <p class="section-kicker section-kicker-light">Start Your Project</p>
+                    <h2 class="section-heading" style="color:#FFFFFF;margin-top:8px;">
+                      Ready to turn your next idea into a standout design?
+                    </h2>
+                    <p style="margin-top:12px;font-size:15px;line-height:1.65;color:rgba(255,255,255,0.75);">
+                      Send your brief directly via WhatsApp, email, or the project enquiry form for a fast, custom quotation.
+                    </p>
+                  </div>
+                  <div style="display:flex;flex-wrap:wrap;gap:12px;">
+                    <a href="${escapeHtml(SITE_CONFIG.contact.whatsappUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-lg btn-primary">
+                      <span style="color:#A78BFA;display:inline-flex;">${ICONS.whatsapp}</span>
+                      <span>WhatsApp Studio</span>
+                    </a>
+                    <button type="button" class="btn btn-lg btn-outline-dark" data-nav="contact">
+                      <span style="color:#A78BFA;display:inline-flex;">${ICONS.mail}</span>
+                      <span>Request a Quote</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </section>
+          `;
+        }
+
+        function renderPortfolioPage() {
+          const counts = {
+            all: PORTFOLIO_PROJECTS.length,
+            'flyers-posters': 0,
+            'logos-branding': 0,
+            'business-cards': 0,
+            'social-media': 0,
+            'invitation-cards': 0,
+            other: 0,
+          };
+
+          for (const p of PORTFOLIO_PROJECTS) {
+            for (const cat of p.categories) {
+              if (Object.prototype.hasOwnProperty.call(counts, cat)) {
+                counts[cat] += 1;
+              }
+            }
+          }
+
+          const filtered =
+            state.activeCategory === 'all'
+              ? PORTFOLIO_PROJECTS
+              : PORTFOLIO_PROJECTS.filter((p) => p.categories.includes(state.activeCategory));
+
+          const activeMeta = PORTFOLIO_CATEGORIES.find((c) => c.id === state.activeCategory);
+
+          return `
+            <section class="page-hero">
+              <div class="container">
+                <p class="section-kicker">Portfolio Archive</p>
+                <h1 class="page-h1">Selected Graphic Design Projects</h1>
+                <p class="page-lead">
+                  Every work below is an original design created by Deguyguy Graphics. Select a category to filter the archive, or click any design to inspect the full artwork without cropping.
+                </p>
+
+                <div class="filter-bar" role="tablist" aria-label="Portfolio categories">
+                  ${PORTFOLIO_CATEGORIES.map((cat) => {
+                    const isSelected = state.activeCategory === cat.id;
+                    return `
+                      <button
+                        type="button"
+                        role="tab"
+                        aria-selected="${isSelected}"
+                        class="filter-tab ${isSelected ? 'is-active' : ''}"
+                        data-filter="${escapeHtml(cat.id)}"
+                      >
+                        <span>${escapeHtml(cat.label)}</span>
+                        <span class="filter-count">${counts[cat.id]}</span>
+                      </button>
+                    `;
+                  }).join('')}
+                </div>
+              </div>
+            </section>
+
+            <section class="band-grey" style="min-height:55vh;">
+              <div class="container">
+                ${
+                  filtered.length > 0
+                    ? `
+                    <div class="gallery-meta-bar">
+                      <span>Showing ${filtered.length} ${filtered.length === 1 ? 'project' : 'projects'} in ${escapeHtml(activeMeta.label)}</span>
+                      <span>Click any artwork for full-screen preview</span>
+                    </div>
+                    <div class="masonry-grid" style="margin-top:24px;">
+                      ${filtered.map(renderProjectCard).join('')}
+                    </div>
+                  `
+                    : `
+                    <div class="empty-state-box">
+                      <p class="section-kicker">${escapeHtml(activeMeta.label)}</p>
+                      <h2 class="section-heading" style="margin-top:8px;">
+                        Custom ${escapeHtml(activeMeta.label)} Available on Request
+                      </h2>
+                      <p style="margin-top:12px;font-size:15px;line-height:1.65;color:var(--text-muted);">
+                        ${escapeHtml(activeMeta.emptyHint || 'New samples for this category are being prepared for the gallery. Reach out directly to discuss your project.')}
+                      </p>
+                      <div style="margin-top:28px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+                        <button type="button" class="btn btn-md btn-primary" data-request-service="${state.activeCategory === 'logos-branding' ? 'Logo Design and Branding' : 'Business Card Design'}">
+                          <span>Request ${escapeHtml(activeMeta.shortLabel)} Quote</span>
+                          ${ICONS.arrowRight}
+                        </button>
+                        <a href="${escapeHtml(buildWhatsAppUrl('Hello Deguyguy Graphics, I would like to enquire about ' + activeMeta.label + '.'))}" target="_blank" rel="noopener noreferrer" class="btn btn-md btn-outline">
+                          <span style="color:#6D28D9;display:inline-flex;">${ICONS.whatsapp}</span>
+                          <span>Ask on WhatsApp</span>
+                        </a>
+                      </div>
+                    </div>
+                  `
+                }
+              </div>
+            </section>
+          `;
+        }
+
+        function renderAboutPage() {
+          return `
+            <section class="page-hero is-grey">
+              <div class="container">
+                <p class="section-kicker">About the Studio</p>
+                <h1 class="page-h1">${escapeHtml(ABOUT_CONTENT.heading)}</h1>
+                <p class="page-lead">${escapeHtml(ABOUT_CONTENT.intro)}</p>
+              </div>
+            </section>
+
+            <section class="band-white">
+              <div class="container two-col-split" style="align-items:center;">
+                <div class="col-span-5">
+                  <div class="owner-card">
+                    ${renderBrandLogo('dark', 'stacked')}
+                    <div class="owner-card-divider">
+                      <p class="section-kicker section-kicker-light">Studio Ownership</p>
+                      <p class="font-display" style="margin-top:6px;font-size:1.25rem;font-weight:700;color:#FFFFFF;">
+                        ${escapeHtml(SITE_CONFIG.ownerName)}
+                      </p>
+                      <p style="margin-top:4px;font-size:14px;color:rgba(255,255,255,0.7);">
+                        Founder &amp; Graphic Designer · ${escapeHtml(SITE_CONFIG.businessName)}
+                      </p>
+                    </div>
+                    <div class="owner-card-divider">
+                      <p class="section-kicker section-kicker-light">Studio Standard</p>
+                      <p style="margin-top:6px;font-size:14px;font-weight:500;color:#FFFFFF;">
+                        ${escapeHtml(SITE_CONFIG.slogan)}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-span-7">
+                  <h2 class="section-heading">${escapeHtml(ABOUT_CONTENT.philosophyTitle)}</h2>
+                  <p style="margin-top:16px;font-size:16px;line-height:1.7;color:var(--text-muted);">
+                    ${escapeHtml(ABOUT_CONTENT.story)}
+                  </p>
+                  <p style="margin-top:16px;font-size:16px;line-height:1.7;color:var(--text-muted);">
+                    ${escapeHtml(ABOUT_CONTENT.philosophy)}
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <section class="band-grey" style="border-top:1px solid var(--border-subtle);border-bottom:1px solid var(--border-subtle);">
+              <div class="container mv-grid">
+                <div class="mv-card">
+                  <p class="section-kicker">Purpose</p>
+                  <h2 class="section-heading" style="margin-top:8px;">${escapeHtml(ABOUT_CONTENT.missionTitle)}</h2>
+                  <p style="margin-top:12px;font-size:15px;line-height:1.7;color:var(--text-muted);">
+                    ${escapeHtml(ABOUT_CONTENT.mission)}
+                  </p>
+                </div>
+                <div class="mv-card">
+                  <p class="section-kicker">Direction</p>
+                  <h2 class="section-heading" style="margin-top:8px;">${escapeHtml(ABOUT_CONTENT.visionTitle)}</h2>
+                  <p style="margin-top:12px;font-size:15px;line-height:1.7;color:var(--text-muted);">
+                    ${escapeHtml(ABOUT_CONTENT.vision)}
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <section class="band-white">
+              <div class="container">
+                <div style="max-width:640px;">
+                  <p class="section-kicker">Principles</p>
+                  <h2 class="section-heading">Core Studio Values</h2>
+                  <p class="section-subcopy">
+                    Every design project—from a single event flyer to a full brand identity—is guided by five clear commitments.
+                  </p>
+                </div>
+
+                <div class="services-grid">
+                  ${ABOUT_CONTENT.values
+                    .map(
+                      (val, idx) => `
+                      <div class="service-card">
+                        <div>
+                          <span class="service-num">0${idx + 1}</span>
+                          <h3 class="service-card-title">${escapeHtml(val.title)}</h3>
+                          <p class="service-card-copy">${escapeHtml(val.description)}</p>
+                        </div>
+                      </div>
+                    `
+                    )
+                    .join('')}
+                </div>
+
+                <div style="margin-top:48px;padding-top:32px;border-top:1px solid var(--border-subtle);display:flex;flex-wrap:wrap;gap:16px;">
+                  <button type="button" class="btn btn-md btn-primary" data-nav="portfolio">
+                    <span>Explore Our Portfolio</span>
+                    ${ICONS.arrowRight}
+                  </button>
+                  <button type="button" class="btn btn-md btn-outline" data-nav="contact">
+                    <span>Start a Design Request</span>
+                  </button>
+                </div>
+              </div>
+            </section>
+          `;
+        }
+
+        function renderServicesPage() {
+          return `
+            <section class="page-hero is-grey">
+              <div class="container">
+                <p class="section-kicker">Design Services</p>
+                <h1 class="page-h1">Creative Services Built Around Your Message</h1>
+                <p class="page-lead">
+                  Whether you need a promotional flyer, a fresh brand logo, or event invitation cards, every project receives a tailored quotation based on your requirements and timeline.
+                </p>
+              </div>
+            </section>
+
+            <section class="band-white">
+              <div class="container">
+                <div class="services-list">
+                  ${STUDIO_SERVICES.map((s) => {
+                    const waUrl = buildWhatsAppUrl(
+                      `Hello Deguyguy Graphics, I would like to request a quotation for ${s.title}.`
+                    );
+                    return `
+                      <article class="service-row">
+                        <div class="sr-col-title">
+                          <span class="service-num">Service ${escapeHtml(s.number)}</span>
+                          <h2 class="section-heading" style="margin-top:6px;">${escapeHtml(s.title)}</h2>
+                          <p style="margin-top:8px;font-size:12px;font-weight:500;color:var(--text-soft);">
+                            Ideal for: ${escapeHtml(s.idealFor)}
+                          </p>
+                        </div>
+
+                        <div class="sr-col-desc">
+                          <p style="font-size:15px;line-height:1.65;color:var(--text-muted);">
+                            ${escapeHtml(s.summary)}
+                          </p>
+                          <ul class="deliverables-list">
+                            ${s.deliverables
+                              .map(
+                                (item) => `
+                                <li>
+                                  <span style="margin-top:2px;display:inline-flex;flex-shrink:0;">${ICONS.check}</span>
+                                  <span>${escapeHtml(item)}</span>
+                                </li>
+                              `
+                              )
+                              .join('')}
+                          </ul>
+                        </div>
+
+                        <div class="sr-col-cta">
+                          <button type="button" class="btn btn-md btn-primary" data-request-service="${escapeHtml(s.title)}">
+                            <span>Request Quotation</span>
+                            ${ICONS.arrowRight}
+                          </button>
+                          <a href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-md btn-outline">
+                            <span style="color:#6D28D9;display:inline-flex;">${ICONS.whatsapp}</span>
+                            <span>Enquire on WhatsApp</span>
+                          </a>
+                        </div>
+                      </article>
+                    `;
+                  }).join('')}
+                </div>
+
+                <div class="cta-banner" style="margin-top:48px;">
+                  <div style="max-width:560px;">
+                    <h2 class="section-heading" style="color:#FFFFFF;">
+                      Need a custom package or multiple designs?
+                    </h2>
+                    <p style="margin-top:10px;font-size:15px;line-height:1.65;color:rgba(255,255,255,0.75);">
+                      Share what you are planning—including your event date, business type, or preferred dimensions—and we will send a fair, custom quote promptly.
+                    </p>
+                  </div>
+                  <button type="button" class="btn btn-lg btn-primary" data-request-service="General Graphic Design Services">
+                    <span>Request Custom Quote</span>
+                    ${ICONS.arrowRight}
+                  </button>
+                </div>
+              </div>
+            </section>
+          `;
+        }
+
+        function renderContactPage() {
+          const initialDesc = state.referenceProjectTitle
+            ? `I would like a design similar to "${state.referenceProjectTitle}". Here are my project details: `
+            : '';
+
+          const socialsRows = SITE_CONFIG.socials
+            .map(
+              (s) => `
+              <div style="display:flex;align-items:center;justify-content:space-between;font-size:14px;color:rgba(255,255,255,0.72);">
+                <span>${escapeHtml(s.name)}</span>
+                ${
+                  s.url
+                    ? `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" style="font-weight:500;color:#A78BFA;text-decoration:underline;">Open Profile</a>`
+                    : `<span style="font-size:12px;color:rgba(255,255,255,0.5);">${escapeHtml(s.statusNote)}</span>`
+                }
+              </div>
+            `
+            )
+            .join('');
+
+          return `
+            <section class="page-hero">
+              <div class="container">
+                <p class="section-kicker">Contact &amp; Project Enquiry</p>
+                <h1 class="page-h1">Let&apos;s Bring Your Ideas to Life.</h1>
+                <p class="page-lead">
+                  Reach out directly via WhatsApp or email, or prepare your project brief below to send your quotation request straight to ${escapeHtml(SITE_CONFIG.ownerName)}.
+                </p>
+              </div>
+            </section>
+
+            <section class="band-grey">
+              <div class="container contact-grid">
+                <div class="contact-info-col">
+                  <div class="contact-panel-dark">
+                    <p class="section-kicker section-kicker-light">Direct Channels</p>
+                    <h2 class="section-heading" style="color:#FFFFFF;margin-top:8px;">
+                      Speak Directly with the Studio
+                    </h2>
+                    <p style="margin-top:8px;font-size:14px;line-height:1.65;color:rgba(255,255,255,0.75);">
+                      Fastest response for quotations, flyer briefs, event designs, and brand identity requests.
+                    </p>
+
+                    <div style="margin-top:24px;display:flex;flex-direction:column;gap:16px;">
+                      <div class="contact-channel-box">
+                        <p style="font-size:12px;font-weight:500;color:rgba(255,255,255,0.6);">WhatsApp</p>
+                        <p class="font-display" style="margin-top:4px;font-size:1.125rem;font-weight:600;color:#FFFFFF;">
+                          ${escapeHtml(SITE_CONFIG.contact.whatsappDisplay)}
+                        </p>
+                        <a href="${escapeHtml(SITE_CONFIG.contact.whatsappUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" style="margin-top:12px;">
+                          <span style="color:#A78BFA;display:inline-flex;">${ICONS.whatsapp}</span>
+                          <span>Message on WhatsApp</span>
+                          ${ICONS.external}
+                        </a>
+                      </div>
+
+                      <div class="contact-channel-box">
+                        <p style="font-size:12px;font-weight:500;color:rgba(255,255,255,0.6);">Email Address</p>
+                        <p style="margin-top:4px;font-size:14px;font-weight:600;word-break:break-all;color:#FFFFFF;">
+                          ${escapeHtml(SITE_CONFIG.contact.email)}
+                        </p>
+                        <a href="${escapeHtml(SITE_CONFIG.contact.emailUrl)}" class="btn btn-sm btn-outline-dark" style="margin-top:12px;">
+                          <span style="color:#A78BFA;display:inline-flex;">${ICONS.mail}</span>
+                          <span>Send an Email</span>
+                        </a>
+                      </div>
+                    </div>
+
+                    <div style="margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.1);">
+                      <p class="section-kicker section-kicker-light">Social Media</p>
+                      <div style="margin-top:10px;display:flex;flex-direction:column;gap:6px;">
+                        ${socialsRows}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="contact-form-col">
+                  <div class="form-card">
+                    <h2 class="section-heading" style="margin-top:0;">Project Enquiry Form</h2>
+                    <p style="margin-top:6px;font-size:14px;color:var(--text-muted);">
+                      Complete your project details below to generate a ready-to-send brief for WhatsApp or email.
+                    </p>
+
+                    <form id="enquiry-form" novalidate style="margin-top:24px;">
+                      <div class="form-group">
+                        <label class="form-label" for="fullName">Full Name</label>
+                        <input id="fullName" name="fullName" type="text" class="form-control" placeholder="Your name or organization" />
+                        <p class="form-error" id="err-fullName" hidden></p>
+                      </div>
+
+                      <div class="form-group">
+                        <label class="form-label" for="email">Email Address</label>
+                        <input id="email" name="email" type="email" class="form-control" placeholder="you@example.com" />
+                        <p class="form-error" id="err-email" hidden></p>
+                      </div>
+
+                      <div class="form-group">
+                        <label class="form-label" for="serviceRequired">Service Required</label>
+                        <select id="serviceRequired" name="serviceRequired" class="form-control">
+                          ${STUDIO_SERVICES.map(
+                            (s) => `
+                            <option value="${escapeHtml(s.title)}" ${state.preselectedService === s.title ? 'selected' : ''}>
+                              ${escapeHtml(s.title)}
+                            </option>
+                          `
+                          ).join('')}
+                        </select>
+                      </div>
+
+                      <div class="form-group">
+                        <label class="form-label" for="projectDescription">Project Description</label>
+                        <textarea id="projectDescription" name="projectDescription" rows="5" class="form-control" placeholder="Share your text details, preferred colors, dimensions, event date, or target deadline...">${escapeHtml(initialDesc)}</textarea>
+                        <p class="form-error" id="err-projectDescription" hidden></p>
+                      </div>
+
+                      <button type="submit" class="btn btn-lg btn-primary" style="width:100%;">
+                        Prepare &amp; Send Enquiry
+                      </button>
+                    </form>
+
+                    <div id="brief-ready-panel" class="brief-ready-box" role="status" hidden></div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          `;
+        }
+
+        // =====================================================================
+        // 5. LIGHTBOX & FORM INTERACTIVITY
+        // =====================================================================
+
+        const resolvedImageCache = {};
+
+        function getCandidateImagePaths(rawSrc) {
+          const fileName = String(rawSrc || '').split('/').pop();
+          if (!fileName) return [rawSrc];
+          const candidates = [
+            rawSrc,
+            `./assets/aistudio/${fileName}`,
+            `./public/assets/aistudio/${fileName}`,
+            `./assets/${fileName}`,
+            `./images/${fileName}`,
+            `./${fileName}`,
+          ];
+          return candidates.filter((item, idx) => item && candidates.indexOf(item) === idx);
+        }
+
+        function attachSmartImageHandler(img, rawSrc, mode) {
+          const candidates = getCandidateImagePaths(rawSrc);
+          let attemptIndex = 0;
+
+          if (resolvedImageCache[rawSrc]) {
+            img.src = resolvedImageCache[rawSrc];
+            return;
+          }
+
+          img.onload = function () {
+            resolvedImageCache[rawSrc] = img.getAttribute('src') || candidates[attemptIndex];
+          };
+
+          img.onerror = function () {
+            attemptIndex += 1;
+            if (attemptIndex < candidates.length) {
+              img.src = candidates[attemptIndex];
+              return;
+            }
+            img.onerror = null;
+            if (mode === 'card' && img.parentElement) {
+              const alt = img.alt || 'Design Artwork';
+              img.parentElement.innerHTML = `
+                <div class="project-fallback">
+                  ${ICONS.image}
+                  <p style="font-size:14px;font-weight:600;color:var(--navy);">${escapeHtml(alt)}</p>
+                  <span style="font-size:12px;">Preview unavailable</span>
+                </div>
+              `;
+            }
+          };
+        }
+
+        function renderLightbox() {
+          const modal = document.getElementById('lightbox-modal');
+          const project = PORTFOLIO_PROJECTS.find((p) => p.id === state.lightboxProjectId);
+
+          if (!project) {
+            modal.hidden = true;
+            document.body.style.overflow = '';
+            return;
+          }
+
+          const lightboxImg = document.getElementById('lightbox-img');
+          lightboxImg.alt = project.title;
+          lightboxImg.src = resolvedImageCache[project.imageSrc] || project.imageSrc;
+          attachSmartImageHandler(lightboxImg, project.imageSrc, 'lightbox');
+
+          document.getElementById('lightbox-category').textContent = project.categoryLabel;
+          document.getElementById('lightbox-title').textContent = project.title;
+          document.getElementById('lightbox-desc').textContent = project.description || '';
+          document.getElementById('lightbox-whatsapp-btn').href = buildWhatsAppUrl(
+            `Hello Deguyguy Graphics, I saw "${project.title}" in your portfolio and would like to enquire about a similar design.`
+          );
+
+          const requestBtn = document.getElementById('lightbox-request-btn');
+          requestBtn.dataset.service = project.requestedServiceName;
+          requestBtn.dataset.refTitle = project.title;
+
+          modal.hidden = false;
+          document.body.style.overflow = 'hidden';
+        }
+
+        function cycleLightbox(direction) {
+          const currentIndex = PORTFOLIO_PROJECTS.findIndex((p) => p.id === state.lightboxProjectId);
+          if (currentIndex === -1) return;
+          const nextIndex =
+            (currentIndex + direction + PORTFOLIO_PROJECTS.length) % PORTFOLIO_PROJECTS.length;
+          state.lightboxProjectId = PORTFOLIO_PROJECTS[nextIndex].id;
+          renderLightbox();
+        }
+
+        function attachImageFallbacks() {
+          document.querySelectorAll('img[data-smart-img]').forEach((img) => {
+            const rawSrc = img.getAttribute('src');
+            const mode = img.getAttribute('data-smart-img') || 'card';
+            attachSmartImageHandler(img, rawSrc, mode);
+          });
+        }
+
+        function attachContactFormHandlers() {
+          const form = document.getElementById('enquiry-form');
+          if (!form) return;
+
+          const nameInput = document.getElementById('fullName');
+          const emailInput = document.getElementById('email');
+          const serviceInput = document.getElementById('serviceRequired');
+          const descInput = document.getElementById('projectDescription');
+          const panel = document.getElementById('brief-ready-panel');
+
+          function setFieldError(inputEl, errorId, message) {
+            const errEl = document.getElementById(errorId);
+            if (message) {
+              inputEl.classList.add('is-invalid');
+              errEl.textContent = message;
+              errEl.hidden = false;
+            } else {
+              inputEl.classList.remove('is-invalid');
+              errEl.textContent = '';
+              errEl.hidden = true;
+            }
+          }
+
+          nameInput.addEventListener('input', () => setFieldError(nameInput, 'err-fullName', ''));
+          emailInput.addEventListener('input', () => setFieldError(emailInput, 'err-email', ''));
+          descInput.addEventListener('input', () =>
+            setFieldError(descInput, 'err-projectDescription', '')
+          );
+
+          form.addEventListener('submit', function (event) {
+            event.preventDefault();
+
+            const fullName = nameInput.value.trim();
+            const email = emailInput.value.trim();
+            const service = serviceInput.value;
+            const description = descInput.value.trim();
+            let valid = true;
+
+            if (fullName.length < 2) {
+              setFieldError(nameInput, 'err-fullName', 'Please enter your full name.');
+              valid = false;
+            }
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+              setFieldError(emailInput, 'err-email', 'Please enter a valid email address.');
+              valid = false;
+            }
+            if (description.length < 12) {
+              setFieldError(
+                descInput,
+                'err-projectDescription',
+                'Please share a short description of your project (at least 12 characters).'
+              );
+              valid = false;
+            }
+
+            if (!valid) return;
+
+            const brief = [
+              'Hello Deguyguy Graphics,',
+              '',
+              'New Design Project Enquiry',
+              `Name: ${fullName}`,
+              `Email: ${email}`,
+              `Service Required: ${service}`,
+              `Project Details: ${description}`,
+            ].join('\n');
+
+            const waHref = buildWhatsAppUrl(brief);
+            const mailHref = buildMailtoUrl(`Design Quotation Request: ${service}`, brief);
+
+            panel.innerHTML = `
+              <h3 class="font-display" style="font-size:1rem;font-weight:700;color:var(--navy);">
+                Your Enquiry Brief Is Ready to Send
+              </h3>
+              <p style="margin-top:4px;font-size:13px;line-height:1.6;color:var(--text-muted);">
+                This site connects you directly with ${escapeHtml(SITE_CONFIG.businessName)} without storing your details on a third-party server. Choose your preferred channel below to deliver your brief immediately:
+              </p>
+              <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;">
+                <a href="${escapeHtml(waHref)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <span style="color:#A78BFA;display:inline-flex;">${ICONS.whatsapp}</span>
+                  <span>Send via WhatsApp</span>
+                  ${ICONS.external}
+                </a>
+                <a href="${escapeHtml(mailHref)}" class="btn btn-sm btn-navy">
+                  <span style="color:#A78BFA;display:inline-flex;">${ICONS.mail}</span>
+                  <span>Open in Email App</span>
+                </a>
+                <button type="button" class="btn btn-sm btn-outline" id="copy-brief-btn">
+                  ${ICONS.copy}
+                  <span id="copy-brief-label">Copy Brief</span>
+                </button>
+              </div>
+            `;
+            panel.hidden = false;
+
+            const copyBtn = document.getElementById('copy-brief-btn');
+            copyBtn.addEventListener('click', async function () {
+              const label = document.getElementById('copy-brief-label');
+              try {
+                await navigator.clipboard.writeText(brief);
+                label.textContent = 'Brief Copied';
+                setTimeout(() => {
+                  if (label) label.textContent = 'Copy Brief';
+                }, 2500);
+              } catch {
+                label.textContent = 'Copy Failed';
+              }
+            });
+          });
+        }
+
+        // =====================================================================
+        // 6. ROUTING & INITIALIZATION
+        // =====================================================================
+
+        function renderApp() {
+          document.title = PAGE_TITLES[state.activePage] || PAGE_TITLES.home;
+          renderHeader();
+          renderFooter();
+
+          const main = document.getElementById('app-main');
+          if (state.activePage === 'home') {
+            main.innerHTML = renderHomePage();
+          } else if (state.activePage === 'portfolio') {
+            main.innerHTML = renderPortfolioPage();
+          } else if (state.activePage === 'about') {
+            main.innerHTML = renderAboutPage();
+          } else if (state.activePage === 'services') {
+            main.innerHTML = renderServicesPage();
+          } else if (state.activePage === 'contact') {
+            main.innerHTML = renderContactPage();
+            attachContactFormHandlers();
+          }
+
+          attachImageFallbacks();
+          renderLightbox();
+        }
+
+        function navigateTo(page, options) {
+          if (!VALID_PAGES.includes(page)) page = 'home';
+          state.activePage = page;
+          state.mobileMenuOpen = false;
+          state.lightboxProjectId = null;
+
+          if (options && options.serviceName !== undefined) {
+            state.preselectedService = options.serviceName || STUDIO_SERVICES[0].title;
+            state.referenceProjectTitle = options.refTitle || '';
+          }
+
+          if (window.location.hash !== `#${page}`) {
+            window.location.hash = page;
+          }
+          renderApp();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Global Event Delegation
+        document.addEventListener('click', function (event) {
+          const navTarget = event.target.closest('[data-nav]');
+          if (navTarget) {
+            navigateTo(navTarget.getAttribute('data-nav'));
+            return;
+          }
+
+          const filterTarget = event.target.closest('[data-filter]');
+          if (filterTarget) {
+            state.activeCategory = filterTarget.getAttribute('data-filter');
+            renderApp();
+            return;
+          }
+
+          const lightboxTarget = event.target.closest('[data-open-lightbox]');
+          if (lightboxTarget) {
+            state.lightboxProjectId = lightboxTarget.getAttribute('data-open-lightbox');
+            renderLightbox();
+            return;
+          }
+
+          const serviceTarget = event.target.closest('[data-request-service]');
+          if (serviceTarget) {
+            navigateTo('contact', {
+              serviceName: serviceTarget.getAttribute('data-request-service'),
+              refTitle: serviceTarget.getAttribute('data-ref-title') || '',
+            });
+            return;
+          }
+
+          if (event.target.closest('#header-cta-btn') || event.target.closest('#mobile-cta-btn')) {
+            navigateTo('contact', { serviceName: STUDIO_SERVICES[0].title, refTitle: '' });
+            return;
+          }
+
+          if (event.target.closest('#mobile-menu-toggle')) {
+            state.mobileMenuOpen = !state.mobileMenuOpen;
+            renderHeader();
+            return;
+          }
+
+          if (event.target.closest('#lightbox-close') || event.target.id === 'lightbox-modal') {
+            state.lightboxProjectId = null;
+            renderLightbox();
+            return;
+          }
+
+          if (event.target.closest('#lightbox-prev')) {
+            cycleLightbox(-1);
+            return;
+          }
+
+          if (event.target.closest('#lightbox-next')) {
+            cycleLightbox(1);
+            return;
+          }
+
+          if (event.target.closest('#lightbox-request-btn')) {
+            const btn = document.getElementById('lightbox-request-btn');
+            navigateTo('contact', {
+              serviceName: btn.dataset.service || STUDIO_SERVICES[0].title,
+              refTitle: btn.dataset.refTitle || '',
+            });
+          }
+        });
+
+        window.addEventListener('keydown', function (event) {
+          if (!state.lightboxProjectId) return;
+          if (event.key === 'Escape') {
+            state.lightboxProjectId = null;
+            renderLightbox();
+          } else if (event.key === 'ArrowLeft') {
+            cycleLightbox(-1);
+          } else if (event.key === 'ArrowRight') {
+            cycleLightbox(1);
+          }
+        });
+
+        window.addEventListener('hashchange', function () {
+          const nextPage = getPageFromHash();
+          if (nextPage !== state.activePage) {
+            state.activePage = nextPage;
+            renderApp();
+          }
+        });
+
+        renderApp();
+      })();
+    </script>
   </body>
 </html>
